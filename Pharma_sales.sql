@@ -1,0 +1,15 @@
+CREATE DATABASE pharma_sales;
+
+USE pharma_sales;
+
+CREATE TABLE stg_pharma_sales (
+    datum DATE PRIMARY KEY,
+    M01AB DECIMAL(12,2),
+    M01AE DECIMAL(12,2),
+    N02BA DECIMAL(12,2),
+    N02BE DECIMAL(12,2),
+    N05B DECIMAL(12,2),
+    N05C DECIMAL(12,2),
+    R03 DECIMAL(12,2),
+    R06 DECIMAL(12,2)
+);
